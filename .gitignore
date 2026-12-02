@@ -1,0 +1,8 @@
+original_sequences/
+manipulated_sequences/
+*.mp4
+*.zip
+*.h5
+*.part
+__pycache__/
+*.py[cod]
